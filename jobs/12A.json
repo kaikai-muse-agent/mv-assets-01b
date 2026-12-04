@@ -1,0 +1,17 @@
+{
+ "fragment": "12A",
+ "prompt": "subject_definitions: Image 1 is the keyboard player exactly as in her character reference: short wavy hair, round glasses, a silver-grey plush bunny hairclip and a silver X-shaped hairpin, silver-grey headphones with white star emblems around her neck, a cream star-knit sweater with dusty-purple stars, dusty-purple denim overalls with cargo pockets, and white sneakers. Her keyboard is lavender-grey with small silver stars on an X-shaped stand wrapped in silver-white fairy lights, with a small grey plush bunny charm hanging from it. Image 2 is the blocking reference only; it places the keyboard player front left and defines positions, not style or outfit. Image 3 is the night-stadium stage with the band's instruments and equipment in place. Audio 1 is the original song's instrumental passage from 95.30–99.30, padded with silence to exactly 5.17 seconds.\n\nsummary: Real concert footage shot on a cinema camera during an instrumental passage in a night stadium. A close detail of the keyboard player's hands shows a short ascending phrase, with blue stage light and the audience softly blurred behind her. Real skin, fabric, and instrument detail. Palette: deep starry blue, silver-white, and pale gold.\n\nretention_analysis: The keyboard player, her hands, outfit, keyboard, stand, fairy lights, and bunny charm remain consistent with Image 1 in every frame. The keyboard's playing edge faces her. Her fingers remain natural and the keyboard keeps its shape. Her lips stay closed. The stage remains consistent with Image 3. Her finger movements follow Audio 1.\n\ndetailed_description: [Shot 1] A close detail of the keyboard player's hands as the camera slides slowly along the keys. She plays a short ascending phrase, with her fingers moving in time with Audio 1. The X-shaped stand's silver-white fairy lights flicker gently. Blue stage light and the audience remain softly out of focus behind her. Her lips stay closed. No subtitles or on-screen text.\n\noverall_soundscape: A large night stadium: the live band plays an instrumental passage following Audio 1, with faint, wide crowd ambience underneath.\n\nnon_diegetic_music: N/A",
+ "refs": [
+  "/mnt/data/mv_pkg/images/键盘手_候选重制_v1.png",
+  "/mnt/data/mv_pkg/images/03_站位图.png",
+  "/mnt/data/mv_pkg/images/舞台_带设备_派生候选_v2.png"
+ ],
+ "audio": "/mnt/data/mv_pkg/audio/slice_12A_pad517.mp3",
+ "num_frames": 124,
+ "width": 1280,
+ "height": 704,
+ "steps": 20,
+ "shift_video": 12.0,
+ "shift_audio": 3.0,
+ "out": "/mnt/data/mv_clips/12A.mp4"
+}

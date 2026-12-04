@@ -1,0 +1,17 @@
+{
+ "fragment": "01A",
+ "prompt": "subject_definitions: Image 1 is the front-facing stadium reference (A02), defining the main stage and giant star structure. Image 2 is the high-angle stadium reference (A01), defining the roof, seating bowl, and overall stadium layout. Image 3 is the stage base with the band's instruments and equipment in place, defining their arrangement. The stage is empty of performers. No audio reference is attached.\n\nsummary: Real concert footage shot on a cinema camera in a packed night stadium before the performance begins. A high, wide view reveals the dark stadium and the empty stage. The audience is seated and visible only as silhouettes. The giant pale-gold star is unlit at the start. Palette: deep starry blue, silver-white, pale gold, and near-black.\n\nretention_analysis: The stadium roof, seating bowl, stage, runway, and giant star retain the same geometry and arrangement as Images 1–3. Stage equipment remains in place, and no performers appear on stage. The audience stays in silhouette, with no clear faces. The giant star's outline remains dark until the final second, when it begins to glow faintly pale gold. Keep the surrounding stadium and audience nearly black. No subtitles or on-screen text.\n\ndetailed_description: [Shot 1] A high, wide crane shot begins on the night sky and the stadium roof, then descends slowly in one continuous movement to reveal the packed seating bowl and the main stage from the front. The audience is seated and seen only as dark silhouettes. The stage is set with the instruments and equipment from Image 3 but has no performers. The central giant star remains unlit until the final second, when its outline shifts from dark to a faint pale-gold glow. No subtitles, no on-screen text.\n\noverall_soundscape: N/A. No audio reference is attached to this segment.\n\nnon_diegetic_music: N/A",
+ "refs": [
+  "/mnt/data/mv_pkg/images/舞台_A02_体育场实体星_定稿.png",
+  "/mnt/data/mv_pkg/images/舞台_A01_体育场大远景_定稿.png",
+  "/mnt/data/mv_pkg/images/舞台_带设备_派生候选_v2.png"
+ ],
+ "audio": null,
+ "num_frames": 145,
+ "width": 1280,
+ "height": 704,
+ "steps": 20,
+ "shift_video": 12.0,
+ "shift_audio": 3.0,
+ "out": "/mnt/data/mv_clips/01A.mp4"
+}

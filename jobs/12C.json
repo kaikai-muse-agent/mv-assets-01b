@@ -1,0 +1,17 @@
+{
+ "fragment": "12C",
+ "prompt": "subject_definitions: Image 1 is the drummer exactly as in her character reference: long wavy high ponytail with a navy scrunchie and a cream double hairclip, silver hoop earrings, layered silver necklaces, a navy track jacket with silver-white shoulder stripes and a small white heart embroidery on the chest, a white top, beige cargo pants, and white sneakers. Her drum kit is deep-blue sparkle with chrome hardware and pale-gold brass cymbals. Image 2 is the blocking reference only; it places the drummer back right and defines positions, not style or outfit. Image 3 is the night-stadium stage with the band's instruments and equipment in place. Audio 1 is the original song's instrumental passage from 101.70–106.30, padded with silence to exactly 5.17 seconds.\n\nsummary: Real concert footage shot on a cinema camera during an instrumental passage in a night stadium. A close view follows the drummer's sticks through a brief drum transition, with the stage and audience lights behind her. Real skin, fabric, metal, and wood. Palette: deep starry blue, silver-white, and pale gold.\n\nretention_analysis: The drummer, her face, hairstyle, outfit, drum kit, and cymbals remain identical to Image 1 in every frame. Each hand holds exactly one stick; both sticks stay intact and never pass through drums or cymbals. She has five fingers on each hand. Her stick movements follow Audio 1. Her lips stay closed, with no open-mouth smile or teeth showing. The stage remains consistent with Image 3.\n\ndetailed_description: [Shot 1] A close view of the drummer and kit. The camera makes a subtle forward move following her drumsticks as she plays one brief drum transition in time with Audio 1. The drum kit's backlight pulses gently with the passage, without rapid flashing. Her lips stay closed. No subtitles, no on-screen text.\n\noverall_soundscape: A large night stadium: the live band plays an instrumental passage following Audio 1, with faint, wide crowd ambience underneath.\n\nnon_diegetic_music: N/A",
+ "refs": [
+  "/mnt/data/mv_pkg/images/鼓手_候选重制_v1.png",
+  "/mnt/data/mv_pkg/images/03_站位图.png",
+  "/mnt/data/mv_pkg/images/舞台_带设备_派生候选_v2.png"
+ ],
+ "audio": "/mnt/data/mv_pkg/audio/slice_12C_pad517.mp3",
+ "num_frames": 124,
+ "width": 1280,
+ "height": 704,
+ "steps": 20,
+ "shift_video": 12.0,
+ "shift_audio": 3.0,
+ "out": "/mnt/data/mv_clips/12C.mp4"
+}

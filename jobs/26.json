@@ -1,0 +1,17 @@
+{
+ "fragment": "26",
+ "prompt": "subject_definitions: Image 1 is the front-facing stadium reference (A02), defining the main stage and giant star structure. Image 2 is the high-angle stadium reference (A01), defining the roof and full seating bowl. Image 3 is the stage base with the band's instruments and equipment in place. Five band members occupy their established positions on the stage, tiny in the distance: keyboard front left, bass mid left, lead singer front center, guitar mid right, drummer back right. No audio reference is attached.\n\nsummary: Real concert footage shot on a cinema camera with a crane in a packed night stadium. An extremely wide view shows the full stadium as the concert ends naturally. The stage and audience star lights gradually dim until only the central giant star glows warmly beneath the night sky. Palette: deep starry blue, silver-white, and pale gold.\n\nretention_analysis: The stadium structure, seating, stage, runway, and giant star remain consistent with Images 1–3. The five performers remain tiny and in their established positions. Their movements settle naturally without a posed group freeze. Audience lights and stage lights dim gradually, leaving the central star's warm pale-gold glow and the stars in the night sky. No clear audience faces, subtitles, or on-screen text.\n\ndetailed_description: [Shot 1] An extremely wide high-angle view shows the full stadium. The camera pulls back very slowly. On stage, the band finishes naturally: the drummer lowers her sticks, and the lead singer lowers her hand from the microphone and looks toward the audience. The performers do not pose or freeze for a group image. Stage lights and audience star lights gradually fade, leaving only the central giant star's warm pale-gold glow and the stars in the night sky. No subtitles, no on-screen text.\n\noverall_soundscape: N/A. No audio reference is attached to this segment; the original full-track master is used in the final edit.\n\nnon_diegetic_music: N/A",
+ "refs": [
+  "/mnt/data/mv_pkg/images/舞台_A02_体育场实体星_定稿.png",
+  "/mnt/data/mv_pkg/images/舞台_A01_体育场大远景_定稿.png",
+  "/mnt/data/mv_pkg/images/舞台_带设备_派生候选_v2.png"
+ ],
+ "audio": null,
+ "num_frames": 170,
+ "width": 1280,
+ "height": 704,
+ "steps": 20,
+ "shift_video": 12.0,
+ "shift_audio": 3.0,
+ "out": "/mnt/data/mv_clips/26.mp4"
+}

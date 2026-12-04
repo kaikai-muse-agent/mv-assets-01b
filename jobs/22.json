@@ -1,0 +1,18 @@
+{
+ "fragment": "22",
+ "prompt": "subject_definitions: Image 1 is the lead singer (S1), exactly as in her character reference: a young woman with a chin-length dark-brown wavy bob with soft bangs, wearing her wine-red distressed denim cropped jacket with star patches and the same outfit shown in her character sheet. Image 2 is the blocking reference for the stage positions and center-stage axis. Image 3 is her matte pink satin microphone on a stand with rose-gold fittings, plain, with no ribbons. Image 4 is the A05 rear-view stadium reference, defining the geometry and perspective from behind the singer toward the audience and stadium. Audio 1 is the original song segment; the lead singer's lip movements follow it exactly.\n\nsummary: Real concert footage shot on a cinema camera from a three-quarter rear view behind the lead singer. Her silhouette and the sea of audience star lights fill the frame; the band is not visible. She looks up at the whole stadium, now revealed as a field of stars. Real concert scale, with deep starry blue, silver-white, and pale-gold lights.\n\nretention_analysis: The singer's hairstyle, silhouette, and outfit remain consistent with Image 1. The rear stadium geometry and perspective remain consistent with Image 4. No band members enter the frame. The audience is seen from behind or in silhouette, with no clear foreground faces. The stadium star lights remain pale gold and silver-white. No subtitles or on-screen text.\n\ndetailed_description: [Shot 1] From a three-quarter rear position behind the lead singer, frame her back and the immense audience beyond her. The camera rises slowly as she lifts her gaze toward the entire stadium. The band remains outside the frame. Stadium star lights glow throughout the stands, making the full arena feel like the night sky. The lead singer's delivery follows Audio 1 exactly: the young woman (S1) sings: <d>[Chinese] 若是走累了就停一停，找个地方抬头看星星。</d> No subtitles, no on-screen text.\n\noverall_soundscape: A large night stadium: the lead vocal and band follow Audio 1, with the crowd singing and cheering softly underneath.\n\nnon_diegetic_music: N/A",
+ "refs": [
+  "/mnt/data/mv_pkg/images/主唱_KSR四宫格_真人版_v3.png",
+  "/mnt/data/mv_pkg/images/03_站位图.png",
+  "/mnt/data/mv_pkg/images/麦克风_重出_v1.png",
+  "/mnt/data/mv_pkg/images/舞台_A05_体育场反打_定稿.png"
+ ],
+ "audio": "/mnt/data/mv_pkg/audio/slice_22.mp3",
+ "num_frames": 155,
+ "width": 1280,
+ "height": 704,
+ "steps": 20,
+ "shift_video": 12.0,
+ "shift_audio": 3.0,
+ "out": "/mnt/data/mv_clips/22.mp4"
+}

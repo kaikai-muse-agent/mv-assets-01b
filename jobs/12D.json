@@ -1,0 +1,17 @@
+{
+ "fragment": "12D",
+ "prompt": "subject_definitions: Image 1 is the bass player exactly as in her character reference: dark hair in a short side-parted wavy bob with a low ponytail, a matte silver-white hairclip, silver star earrings, a single fine silver chain necklace, a dark green distressed denim cropped jacket with star patches over a white crop top, a white pleated mini skirt with a dark green plaid panel at the hip, black studded wristbands, black crew socks, black chunky lace-up boots, and a black four-string bass with a white pickguard and pale maple neck. Image 2 is the blocking reference only; it places the bass player mid left and defines positions, not style or outfit. Image 3 is the night-stadium stage with the band's instruments and equipment in place. Audio 1 is the original song's instrumental passage from 105.70–109.98, padded with silence to exactly 5.17 seconds.\n\nsummary: Real concert footage shot on a cinema camera during an instrumental passage in a night stadium. The shot begins on the bass strings and rises to reveal the bass player as she plucks in time with the music and gives a small nod. Real skin, fabric, and instrument detail. Palette: deep starry blue, silver-white, and pale gold.\n\nretention_analysis: The bass player, her face, hairstyle, outfit, bass, and instrument details remain consistent with Image 1 in every frame. Her hands and fingers remain natural, and the bass retains its shape. Her plucking follows Audio 1. Her lips stay closed. The stage remains consistent with Image 3.\n\ndetailed_description: [Shot 1] A close view begins on the bass strings and rises smoothly to reveal the bass player. She plucks the strings in time with Audio 1 and gives a small nod. A silver-white rim light gradually strengthens around her and the bass. Her lips stay closed. No subtitles, no on-screen text.\n\noverall_soundscape: A large night stadium: the live band plays an instrumental passage following Audio 1, with faint, wide crowd ambience underneath.\n\nnon_diegetic_music: N/A",
+ "refs": [
+  "/mnt/data/mv_pkg/images/贝斯手_候选重制_v2.png",
+  "/mnt/data/mv_pkg/images/03_站位图.png",
+  "/mnt/data/mv_pkg/images/舞台_带设备_派生候选_v2.png"
+ ],
+ "audio": "/mnt/data/mv_pkg/audio/slice_12D_pad517.mp3",
+ "num_frames": 124,
+ "width": 1280,
+ "height": 704,
+ "steps": 20,
+ "shift_video": 12.0,
+ "shift_audio": 3.0,
+ "out": "/mnt/data/mv_clips/12D.mp4"
+}

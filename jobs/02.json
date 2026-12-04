@@ -1,0 +1,17 @@
+{
+ "fragment": "02",
+ "prompt": "subject_definitions: Image 1 is the lead singer (S1), exactly as in her character reference: a young woman with a chin-length dark-brown wavy bob and soft bangs, light freckles across her nose and cheeks, a wine-red distressed denim cropped jacket with star patches over a white crop top, a black studded choker, layered silver star necklaces, silver star earrings, a white pleated mini skirt with a wine-red plaid panel at the waist, cream slouchy socks, and wine-red platform lace-up boots. Image 2 is her matte pink satin microphone on a stand with rose-gold fittings, plain, with no ribbons. Image 3 is the front-facing stadium stage: a vast night stadium with a giant pale-gold star structure at center stage, deep starry-blue light, and silver beams. Audio 1 is the original song segment; her lip movements follow it exactly.\n\nsummary: Real concert footage shot on a cinema camera from the audience in a night stadium. The lead singer is centered beyond softly blurred raised arms and sparse star lights. Her spotlight gradually reveals her against the dark stage. Real skin, hair, and denim texture. Palette: deep starry blue, silver-white, and pale gold, with the singer's wine-red jacket as the warm accent.\n\nretention_analysis: Her face, skin tone, freckles, hairstyle, outfit, and microphone remain identical to Images 1 and 2 in every frame. Her skin retains natural texture, with visible pores and freckles. The stage remains consistent with Image 3. The audience foreground stays soft and indistinct. Only the lead singer sings. No subtitles or on-screen text.\n\ndetailed_description: [Shot 1] From the audience, a medium view frames the lead singer at center stage. The camera pushes in slowly while focus shifts from the softly blurred raised arms and star lights in the foreground to the singer. She takes a breath, rests her right hand on the microphone stand, and begins singing with natural jaw and breathing motion; her mouth shapes follow Audio 1 exactly: the young woman (S1) sings: <d>[Chinese] 记得你呱呱坠地的哭声。</d> Her spotlight gradually brightens from darkness to a soft silver-white with a pale-gold warmth. No subtitles, no on-screen text.\n\noverall_soundscape: A large night stadium: the lead vocal and band follow Audio 1, with faint, wide crowd ambience underneath.\n\nnon_diegetic_music: N/A",
+ "refs": [
+  "/mnt/data/mv_pkg/images/主唱_KSR四宫格_真人版_v3.png",
+  "/mnt/data/mv_pkg/images/麦克风_重出_v1.png",
+  "/mnt/data/mv_pkg/images/舞台_A02_体育场实体星_定稿.png"
+ ],
+ "audio": "/mnt/data/mv_pkg/audio/slice_02.mp3",
+ "num_frames": 226,
+ "width": 1280,
+ "height": 704,
+ "steps": 20,
+ "shift_video": 12.0,
+ "shift_audio": 3.0,
+ "out": "/mnt/data/mv_clips/02.mp4"
+}
